@@ -35,9 +35,13 @@ Other 5 methods and places you can get wechat verification services:
 
 
 #6 Chinese restaurant
+
 #7 Taobao marketplace
+
 #8 youtube videos
+
 #9 post a job for wechat sign up
+
 #10 go to the wechat help center
 
 
